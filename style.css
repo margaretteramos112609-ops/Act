@@ -1,0 +1,49 @@
+/* =============================
+   CSS ACTIVITY INSTRUCTIONS
+   Add the missing CSS styles!
+=============================*/
+
+/* 1. Universal Selector – Reset margin and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. Element Selector – Style the table */
+
+table {
+    width: 100%;
+    background-color: pink;   
+    padding:10px;
+    margin: 20px auto;
+    border-collapse: collapse ;
+    background-color: lightpink;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* 3. Class Selector – Style plant names */
+.plant-name {
+    padding: 5px;
+    font-size: 16px;
+    font-style: italic;
+    color: deeppink;
+}
+
+/* 4. ID Selector – Style the title */
+#title {
+    text-align: center;
+    color: hotpink;background-color: hotpink;
+
+    background-color: deeppink;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+/* 5. Grouping Selector – Style all table cells and list items */
+td, li {
+    border: 2px solid skyblue;
+    vertical-align: top;
+}
